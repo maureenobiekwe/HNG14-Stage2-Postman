@@ -1,0 +1,9 @@
+# Use this workspace to collaborate
+workspace:
+  id: 82a3b1c5-5762-4a06-87d3-e220c7039fb6
+
+localResources:
+  collections:
+    - ..\Stage2_TestRun_Human AI.postman_collection.json
+  environments:
+    - ..\Zedu Staging Stage 2.postman_environment.json
